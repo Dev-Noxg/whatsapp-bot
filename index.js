@@ -1,4 +1,6 @@
-const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, delay } = require('@whiskeysockets/baileys');
+const http = require('http');
+const port = process.env.PORT || 3000;
+http.createServer((req, res) => res.end("WhatsApp Bot is Alive!")).listen(port);const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, delay } = require('@whiskeysockets/baileys');
 const readline = require('readline');
 const pino = require('pino');
 
